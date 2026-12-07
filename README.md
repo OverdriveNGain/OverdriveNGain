@@ -1,7 +1,7 @@
 ### Hi, I'm Jeremy 👋
 
 <p align="center">
-  <b>Software Engineer at Maya Philippines</b> — fintech mobile & backend at scale
+  <b>Software Engineer at Maya Philippines</b>. Fintech mobile & backend at scale.
 </p>
 
 <p align="center">
